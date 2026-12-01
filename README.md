@@ -274,11 +274,6 @@ From infrastructure monitoring and network management to security awareness, aut
 
 Its scalable architecture makes it suitable for businesses of all sizes, while its modular design allows organizations to deploy the features that best match their operational requirements. As cyber threats continue to evolve, Expendable Orca provides a modern foundation for centralized cyber security management, enabling security teams to collaborate effectively, respond efficiently, and maintain visibility across their digital environments.
 
-
-
-
-
-
 # How to clone the repo
 ```bash
 git clone https://github.com/Iankulani/expendable_orca.git
